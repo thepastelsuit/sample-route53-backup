@@ -296,7 +296,7 @@ Resources:
       Description: Triggers Lambda function daily
       FlexibleTimeWindow:
         Mode: 'OFF'
-      ScheduleExpression: rate(1 days)  # Runs daily at deployment time UTC
+      ScheduleExpression: rate(30 days)  # Runs every 30 days
       Target:
         Arn: !GetAtt Route53BackupFunction.Arn
         RoleArn: !GetAtt Route53BackupSchedulerRole.Arn
